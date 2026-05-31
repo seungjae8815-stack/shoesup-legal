@@ -1,0 +1,136 @@
+/* ShoesUp 법무 페이지 — 컨셉 B (스티커북 + 파스텔) */
+:root {
+  --cream: #FFF7EC;
+  --card: #FFFFFF;
+  --ink: #2B2D42;
+  --coral: #FF6F5E;
+  --lime: #C7E85B;
+  --mint: #49C5B1;
+  --muted: #8A8597;
+  --line: #E5DCCB;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+  line-height: 1.75;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 20px 80px;
+}
+
+h1, h2, h3 {
+  font-family: 'Jua', 'Noto Sans KR', sans-serif;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+h1 { font-size: 30px; margin: 8px 0 4px; }
+h2 {
+  font-size: 22px;
+  margin: 36px 0 12px;
+  padding-top: 20px;
+  border-top: 2px dashed var(--line);
+}
+h3 { font-size: 18px; margin: 22px 0 6px; }
+
+a { color: var(--coral); text-decoration: none; font-weight: 700; }
+a:hover { text-decoration: underline; }
+
+p, li { color: var(--ink); }
+li { margin: 4px 0; }
+strong { color: var(--ink); }
+
+.muted { color: var(--muted); font-size: 14px; }
+
+/* 헤더 */
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: var(--coral);
+  border: 2px solid var(--ink);
+  font-family: 'Jua', sans-serif;
+  font-size: 24px;
+  color: #fff;
+}
+.brand { font-family: 'Jua', sans-serif; font-size: 20px; }
+
+/* 카드 */
+.card {
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  padding: 22px 24px;
+  margin: 16px 0;
+}
+
+/* 안내 박스 */
+.note {
+  background: #FDF1DE;
+  border: 1.5px solid var(--line);
+  border-radius: 16px;
+  padding: 14px 18px;
+  margin: 18px 0;
+  font-size: 14.5px;
+}
+.note.warn {
+  background: #FFE3D9;
+  border-color: var(--coral);
+}
+
+/* 메인 페이지 링크 버튼 */
+.doclink {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  padding: 18px 20px;
+  margin: 14px 0;
+  color: var(--ink);
+  font-weight: 700;
+  font-family: 'Jua', sans-serif;
+  font-size: 18px;
+  transition: transform .08s ease;
+}
+.doclink:hover { transform: translateY(-2px); text-decoration: none; }
+.doclink .ico {
+  width: 38px; height: 38px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 12px; font-size: 20px;
+  border: 2px solid var(--ink);
+}
+.doclink .arrow { margin-left: auto; color: var(--muted); }
+.doclink small { display: block; font-family: 'Noto Sans KR'; font-weight: 400; font-size: 13px; color: var(--muted); }
+
+/* 푸터 / 네비 */
+.backnav { margin: 24px 0 8px; }
+footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 2px dashed var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
